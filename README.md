@@ -240,3 +240,7 @@ written by `scripts/build_paper_data.py`.
 ## License
 
 Apache-2.0. See `LICENSE`. Citation metadata is in `CITATION.cff`.
+
+## Contributors
+- [@alfar1zi](https://github.com/alfar1zi)
+- [@alezunadhif](https://github.com/alezunadhif)
